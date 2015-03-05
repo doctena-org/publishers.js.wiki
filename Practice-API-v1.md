@@ -130,4 +130,8 @@ The JSON response contains two root elements:
 `next_page_token` - contains a token that can be used to return up to 20 additional results. A next_page_token will not be returned if there are no additional results to display. The maximum number of results that can be returned is 60. There is a short delay between when a next_page_token is issued, and when it will become valid.
 
 
+### Status Codes
+
+`OK` indicates that no errors occurred`
+`INVALID_TOKEN` indicates that either the sync or page token is invalid.
 
