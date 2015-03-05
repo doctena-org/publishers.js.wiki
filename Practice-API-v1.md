@@ -132,6 +132,6 @@ The JSON response contains two root elements:
 
 ### Status Codes
 
-`OK` indicates that no errors occurred`
-`INVALID_TOKEN` indicates that either the sync or page token is invalid.
+- `OK` indicates that no errors occurred
+- `INVALID_TOKEN` indicates that either the sync or page token is invalid.
 
