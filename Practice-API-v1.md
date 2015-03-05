@@ -135,3 +135,7 @@ The JSON response contains two root elements:
 - `OK` indicates that no errors occurred
 - `INVALID_TOKEN` indicates that either the sync or page token is invalid.
 
+
+## Search Results
+
+When the Practice service returns JSON results from a search, it places them within a results array. Even if the service returns no results it still returns an empty results array.
