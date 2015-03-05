@@ -163,7 +163,7 @@ Each result within the results array may contain the following fields:
 - `url` contains the URL of the official doxter page for this practice
 - `rating` the user's overall rating for this practice.
 - `job_titles[]` contains an array of practice type or gender inflected specialties. For example: dentist will inflect to `"Zahnarzt"` for a single male practice, `"Zahnärztin"` for a single female practice and `"Zahnmedizin"` for a group practice.
-- `focuses[]` an array of focus areas of the practice
+- `focuses[]` an array of focus areas of the practice. In contrast to the `job_titles` this is not a curated list. The list may contain entries like `"Ästhetische Zahnmedizin`", `"Prophylaxe"` or `"Invisalign"`
 - `photos[]` an array of photo urls. A Practice Search will return at most one photo object. 
 - `insurances[]` is a list of accepted insurances. It can contain `GKV` and `PKV`.
 - `geometry` contains geometry information about the result, including the location (geocode) of the place.
