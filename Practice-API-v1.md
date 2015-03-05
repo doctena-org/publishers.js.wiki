@@ -9,7 +9,7 @@ The doxter Practice API uses BASIC AUTH to authenticate valid consumers. Contact
 
 ## Practice Search
 
-A Practice Search returns a list of practices along with summary information about each practice. The default is to return all active practices on doxter. If the results may be paginated, in which case you find a `pageToken` in the metadata.
+A Practice Search returns a list of practices along with summary information about each practice. The default is to return all active practices on doxter. The results may be paginated, in which case you find a `pageToken` in the metadata.
 
 A Search request is an HTTP URL of the following form:
 
