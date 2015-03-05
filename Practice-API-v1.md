@@ -130,11 +130,17 @@ The JSON response contains two root elements:
 `next_page_token` - contains a token that can be used to return up to 20 additional results. A next_page_token will not be returned if there are no additional results to display. The maximum number of results that can be returned is 60. There is a short delay between when a next_page_token is issued, and when it will become valid.
 
 
-### Status Codes
+### Metadata
+
+#### Status Code:
 
 - `OK` indicates that no errors occurred
 - `INVALID_TOKEN` indicates that either the sync or page token is invalid.
 
+#### Synchronization:
+
+- `syncToken` - Token obtained from the nextSyncToken field returned on the last page of results from the previous list request. It makes the result of this list request contain only entries that have changed since then. (Learn more)[https://developers.google.com/google-apps/calendar/v3/sync]  about incremental synchronization from the Google Calendar API). Optional. The default is to return all entries.
+- ``
 
 ## Search Results
 
