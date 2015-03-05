@@ -148,13 +148,15 @@ When the Practice service returns JSON results from a search, it places them wit
 Each result within the results array may contain the following fields:
 
 - `id` - contains a unique stable identifier denoting this practice
-- `type` - describing the given practice. Types are `single` for an individual practice and `group` for group practices.
+- `type` - describing the given practice. Possible types are:
+  - `"single"` an individual practice with one doctor
+  - `"group"` for group practices.
 - `formatted_name` is a string containing the human-readable name of this practice
 - `name_components[]` is an array of separate name components. It can contain:
-  - `gender` is either `Herr` or `Frau`
-  - `title` contains the academic title like `Dr.` or `Prof.`
-  - `first_name`
-  - `last_name`
+  - `gender` can be either: `"Herr"` or `"Frau"`
+  - `title` contains the academic title like `"Dr."` or `"Prof. Dr."`
+  - `first_name` is the first name of the person
+  - `last_name` is the last name of the person
   - `company` the name of the practice
 - `formatted_address` is a string containing the human-readable address of this place.
 - `international_phone_number` contains the place's phone number in international format. International format includes the country code, and is prefixed with the plus (+) sign.
