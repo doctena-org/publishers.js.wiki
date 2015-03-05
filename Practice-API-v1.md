@@ -14,7 +14,7 @@ A Practice Search returns a list of practices along with summary information abo
 A Search request is an HTTP URL of the following form:
 
 ```
-GET https://www.doxter.de/api/practices/v1/search.json?parameters
+GET https://www.doxter.de/api/practice/v1/search.json?parameters
 ```
 
 **Optional parameters**
