@@ -11,7 +11,7 @@ The doxter Places uses BASIC AUTH to authenticate valid consumers. Contact Doxte
 
 A Practice Search returns a list of practices along with summary information about each practice.
 
-A Nearby Search request is an HTTP URL of the following form:
+A Search request is an HTTP URL of the following form:
 
 ```
 GET https://www.doxter.de/api/practices/v1/search.json?parameters
