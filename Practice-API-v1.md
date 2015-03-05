@@ -147,15 +147,20 @@ When the Practice service returns JSON results from a search, it places them wit
 
 Each result within the results array may contain the following fields:
 
-- `id`
-- `type`
-- `formatted_name`
-- `name_components`
-- `formatted_address`
-- `international_phone_number`
-- `url`:
-- `rating`
-- `job_titles`
+- `id` - contains a unique stable identifier denoting this practice
+- `type` - describing the given practice. Types are `single` for an individual practice and `group` for group practices.
+- `formatted_name` is a string containing the human-readable name of this practice
+- `name_components` is an array of separate name components. It can contain:
+  - `gender` is either `Herr` or `Frau`
+  - `title` contains the academic title like `Dr.` or `Prof.`
+  - `first_name`
+  - `last_name`
+  - `company` the name of the practice
+- `formatted_address` is a string containing the human-readable address of this place.
+- `international_phone_number` contains the place's phone number in international format. International format includes the country code, and is prefixed with the plus (+) sign.
+- `url` contains the URL of the official doxter page for this practice
+- `rating` the user's overall rating for this practice
+- `job_titles` is an array 
 - `focuses`
 - `photos`
 - `insurances`
