@@ -150,7 +150,7 @@ Each result within the results array may contain the following fields:
 - `id` - contains a unique stable identifier denoting this practice
 - `type` - describing the given practice. Types are `single` for an individual practice and `group` for group practices.
 - `formatted_name` is a string containing the human-readable name of this practice
-- `name_components` is an array of separate name components. It can contain:
+- `name_components[]` is an array of separate name components. It can contain:
   - `gender` is either `Herr` or `Frau`
   - `title` contains the academic title like `Dr.` or `Prof.`
   - `first_name`
@@ -159,7 +159,7 @@ Each result within the results array may contain the following fields:
 - `formatted_address` is a string containing the human-readable address of this place.
 - `international_phone_number` contains the place's phone number in international format. International format includes the country code, and is prefixed with the plus (+) sign.
 - `url` contains the URL of the official doxter page for this practice
-- `rating` the user's overall rating for this practice
+- `rating` the user's overall rating for this practice.
 - `job_titles[]` contains an array of practice type or gender inflected specialties. For example: dentist will inflect to `Zahnarzt` for a single male practice, `Zahnärztin` for a single female practice and `Zahnmedizin` for a group practice.
 - `focuses[]` an array of focus areas of the practice
 - `photos[]` an array of photo urls. A Practice Search will return at most one photo object. 
