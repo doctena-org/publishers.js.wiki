@@ -19,5 +19,6 @@ GET https://www.doxter.de/api/practices/v1/search.json?parameters
 
 **Optional parameters**
 
-- `syncToken`: Token obtained from the nextSyncToken field returned on the last page of results from the previous request. It makes the result of this list request contain only entries that have changed since then. All events deleted since the previous list request will always be in the result set
+- `syncToken` - Token obtained from the nextSyncToken field returned on the last page of results from the previous request. It makes the result of this list request contain only entries that have changed since then. All events deleted since the previous list request will always be in the result set
 
+- `pageToken` - Token specifying which result page to return. Optional.
