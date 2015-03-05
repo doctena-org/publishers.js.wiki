@@ -139,3 +139,21 @@ The JSON response contains two root elements:
 ## Search Results
 
 When the Practice service returns JSON results from a search, it places them within a results array. Even if the service returns no results it still returns an empty results array.
+
+Each result within the results array may contain the following fields:
+
+- `id`
+- `type`
+- `formatted_name`
+- `name_components`
+- `formatted_address`
+- `international_phone_number`
+- `url`:
+- `rating`
+- `job_titles`
+- `focuses`
+- `photos`
+- `insurances`
+- `geometry`
+- `address_components`
+- `status`
