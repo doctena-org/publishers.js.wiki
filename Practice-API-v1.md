@@ -4,7 +4,7 @@ The doxter Practice API is a service that returns information about doctor pract
 
 ### Authentication
 
-The doxter Places uses BASIC AUTH to authenticate valid consumers. Contact Doxter to receive your credentials.
+The doxter Practice API uses BASIC AUTH to authenticate valid consumers. Contact Doxter to receive your credentials.
 
 
 ## Practice Search
