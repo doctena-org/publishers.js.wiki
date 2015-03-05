@@ -14,12 +14,10 @@ A Practice Search returns a list of practices along with summary information abo
 A Nearby Search request is an HTTP URL of the following form:
 
 ```
-https://www.doxter.de/api/practices/v1/search.json?parameters
+GET https://www.doxter.de/api/practices/v1/search.json?parameters
 ```
 
 **Optional parameters**
-
-Optional parameters
 
 - syncToken: Token obtained from the nextSyncToken field returned on the last page of results from the previous request. It makes the result of this list request contain only entries that have changed since then. All events deleted since the previous list request will always be in the result set
 
