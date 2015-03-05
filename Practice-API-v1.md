@@ -160,7 +160,7 @@ Each result within the results array may contain the following fields:
 - `international_phone_number` contains the place's phone number in international format. International format includes the country code, and is prefixed with the plus (+) sign.
 - `url` contains the URL of the official doxter page for this practice
 - `rating` the user's overall rating for this practice.
-- `job_titles[]` contains an array of practice type or gender inflected specialties. For example: dentist will inflect to `Zahnarzt` for a single male practice, `Zahnärztin` for a single female practice and `Zahnmedizin` for a group practice.
+- `job_titles[]` contains an array of practice type or gender inflected specialties. For example: dentist will inflect to `"Zahnarzt"` for a single male practice, `"Zahnärztin"` for a single female practice and `"Zahnmedizin"` for a group practice.
 - `focuses[]` an array of focus areas of the practice
 - `photos[]` an array of photo urls. A Practice Search will return at most one photo object. 
 - `insurances[]` is a list of accepted insurances. It can contain `GKV` and `PKV`.
