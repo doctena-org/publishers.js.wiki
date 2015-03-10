@@ -137,7 +137,7 @@ The JSON response contains two root elements:
 
 #### Synchronization:
 
-- `nextSyncToken` - Token obtained from the nextSyncToken field returned on the last page of results from the previous list request. It makes the result of this list request contain only entries that have changed since then. [Learn more](https://developers.google.com/google-apps/calendar/v3/sync)  about incremental synchronization from the Google Calendar API). Optional. The default is to return all entries.
+- `nextSyncToken` - Token used at a later point in time to retrieve only the entries that have changed since this result was returned. Omitted if further results are available, in which case nextPageToken is provided. [Learn more](https://developers.google.com/google-apps/calendar/v3/sync)  about incremental synchronization from the Google Calendar API). Optional. The default is to return all entries.
 
 - `nextPageToken` - Token used to access the next page of this result. Omitted if no further results are available, in which case nextSyncToken is provided.
 
