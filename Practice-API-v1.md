@@ -130,14 +130,16 @@ The JSON response contains two root elements:
 
 ### Metadata
 
-#### Status Code:
+#### Status Codes
 
 - `OK` indicates that no errors occurred
 - `INVALID_TOKEN` indicates that either the sync or page token is invalid.
 
-#### Synchronization:
+#### Synchronization Data
 
-- `nextSyncToken` - Token used at a later point in time to retrieve only the entries that have changed since this result was returned. Omitted if further results are available, in which case nextPageToken is provided. [Learn more](https://developers.google.com/google-apps/calendar/v3/sync)  about incremental synchronization from the Google Calendar API). Optional. The default is to return all entries.
+Using the metadata from the Service "you can keep data for all calendar collections in sync while saving bandwidth" [Synchronize Resources Efficiently, Google Calendar API](https://developers.google.com/google-apps/calendar/v3/sync).
+
+- `nextSyncToken` - Token used at a later point in time to retrieve only the entries that have changed since this result was returned. Omitted if further results are available, in which case nextPageToken is provided.
 
 - `nextPageToken` - Token used to access the next page of this result. Omitted if no further results are available, in which case nextSyncToken is provided.
 
