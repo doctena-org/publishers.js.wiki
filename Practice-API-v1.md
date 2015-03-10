@@ -137,7 +137,7 @@ The JSON response contains two root elements:
 
 #### Synchronization Data
 
-Using the metadata from the Service "you can keep data for all calendar collections in sync while saving bandwidth" [Synchronize Resources Efficiently, Google Calendar API](https://developers.google.com/google-apps/calendar/v3/sync).
+Using the metadata from the Service "you can keep data for all calendar collections in sync while saving bandwidth" ([_Synchronize Resources Efficiently, Google Calendar API_](https://developers.google.com/google-apps/calendar/v3/sync)).
 
 - `nextSyncToken` - Token used at a later point in time to retrieve only the entries that have changed since this result was returned. Omitted if further results are available, in which case nextPageToken is provided.
 
