@@ -1,1 +1,1 @@
-* [Practice API](/practice_API_v1)
+* (Practice API)[https://github.com/doxter/publishers.js/wiki/Practice-API-v1]
