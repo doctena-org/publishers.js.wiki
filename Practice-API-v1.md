@@ -14,7 +14,7 @@ A Practice Search returns a list of practices along with summary information abo
 A Search request is an HTTP URL of the following form:
 
 ```
-GET https://practices.doxterapis.com/v1/search?parameters
+GET http://practices.doxterapis.com/v1/search?parameters
 ```
 
 **Optional parameters**
