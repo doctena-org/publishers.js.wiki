@@ -14,16 +14,16 @@ A Practice Search returns a list of practices along with summary information abo
 A Search request is an HTTP URL of the following form:
 
 ```
-GET http://practices.doxterapis.com/v1/search?parameters
+GET https://practices.doxterapis.com/v1/search?parameters
 ```
 
 **Optional parameters**
 
 _(token explanation is taken verbatim from google calendar api)_
 
-- `syncToken` - Token obtained from the `nextSyncToken` field returned on the last page of results from the previous request. It makes the result of this list request contain only entries that have changed since then. All events deleted since the previous list request will always be in the result set
+- `sync_token` - Token obtained from the `next_sync_token` field returned on the last page of results from the previous request. It makes the result of this list request contain only entries that have changed since then. All events deleted since the previous list request will always be in the result set
 
-- `pageToken` - Token obtained from the `nextPageToken` field that is returned if the results are paginated. Optional, but always together with `syncToken`.
+- `page_token` - Token obtained from the `next_page_token` field that is returned if the results are paginated. Optional, but always together with `sync_token`.
 
 
 ## Search Responses
@@ -35,7 +35,7 @@ Search responses are returned JSON format. The following example shows a search 
     "results": [
         {
             "id": "54dde78366323021eb550000",
-            "type": "group",
+            "type": "GROUP",
             "formatted_name": "HNO Praxis Fuhrmann, Weikert, Hake",
             "name_components": {
                 "company": "HNO Praxis Fuhrmann, Weikert, Hake"
@@ -70,11 +70,11 @@ Search responses are returned JSON format. The following example shows a search 
                 "zip": "93053",
                 "city": "Regensburg"
             },
-            "status": "listed"
+            "status": "LISTED"
         },
         {
             "id": "54ddef6d3030312a5d420000",
-            "type": "single",
+            "type": "SINGLE",
             "formatted_name": "Dr. Marc Lamek",
             "name_components": {
                 "gender": "Herr",
@@ -83,7 +83,7 @@ Search responses are returned JSON format. The following example shows a search 
                 "last_name": "Lamek"
             },
             "formatted_address": "Rehmstr. 1a, 49080 Osnabrück",
-            "international_phone_number": null,
+            "international_phone_number": '+49 30 1234 456',
             "url": "http://www.doxter.de/doctors/54ddef6d3030312a5d420000",
             "rating": 4.9,
             "job_titles": [
@@ -114,7 +114,7 @@ Search responses are returned JSON format. The following example shows a search 
                 "zip": "49080",
                 "city": "Osnabrück"
             },
-            "status": "listed"
+            "status": "LISTED"
         }],
       "nextSyncToken": "T1FNcjB4Nlc3OU1QczVBdFRqUGFmemxiSWU2alV6b2pnZ29ZQ2xSdElNdEJTNnBnWENNWHRiYStMZUJ0ZXpFTy0tcEhZVHd3eUwxeTBuQmpRcXdyUFA4dz09--c2e9930792560c97e6fd22c91a6ae3ba123232",
       "status": "OK"    
@@ -137,9 +137,9 @@ The JSON response contains two root elements:
 
 Using the metadata from the Practice Service "you can keep data for all [practice] collections in sync while saving bandwidth" ([_Synchronize Resources Efficiently, Google Calendar API_](https://developers.google.com/google-apps/calendar/v3/sync)).
 
-- `nextSyncToken` - Token used at a later point in time to retrieve only the entries that have changed since this result was returned. Omitted if further results are available, in which case nextPageToken is provided.
+- `next_sync_token` - Token used at a later point in time to retrieve only the entries that have changed since this result was returned. Omitted if further results are available, in which case next_page_token is provided.
 
-- `nextPageToken` - Token used to access the next page of this result. Omitted if no further results are available, in which case nextSyncToken is provided.
+- `next_page_token` - Token used to access the next page of this result. Omitted if no further results are available, in which case next_sync_token is provided.
 
 ## Search Results
 
@@ -149,8 +149,8 @@ Each result within the results array may contain the following fields:
 
 - `id` - contains a unique stable identifier denoting this practice
 - `type` - describing the given practice. Possible types are:
-  - `"single"` an individual practice with one doctor
-  - `"group"` for group practices.
+  - `"SINGLE"` an individual practice with one doctor
+  - `"GROUP"` for group practices.
 - `formatted_name` is a string containing the human-readable name of this practice
 - `name_components[]` is an array of separate name components. It can contain:
   - `gender` can be either: `"Herr"` or `"Frau"`
@@ -172,5 +172,5 @@ Each result within the results array may contain the following fields:
   - `zip`
   - `city`
 - `status`: Status of the practice. Possible values are:
-  - `"deleted"` - the practice has been deleted from doxter
-  - `"listed"` - the practice is listed on doxter
+  - `"DELETED"` - the practice has been deleted from doxter
+  - `"LISTED"` - the practice is listed on doxter
