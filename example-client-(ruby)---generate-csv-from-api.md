@@ -1,4 +1,4 @@
-```
+```ruby
 require 'json'
 require 'csv'
 require 'httparty'
