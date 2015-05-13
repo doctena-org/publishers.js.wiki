@@ -83,7 +83,7 @@ Search responses are returned JSON format. The following example shows a search 
                 "last_name": "Lamek"
             },
             "formatted_address": "Rehmstr. 1a, 49080 Osnabrück",
-            "international_phone_number": '+49 30 1234 456',
+            "international_phone_number": "+49 30 1234 456",
             "url": "http://www.doxter.de/doctors/54ddef6d3030312a5d420000",
             "rating": 4.9,
             "job_titles": [
@@ -116,7 +116,7 @@ Search responses are returned JSON format. The following example shows a search 
             },
             "status": "LISTED"
         }],
-      "nextSyncToken": "T1FNcjB4Nlc3OU1QczVBdFRqUGFmemxiSWU2alV6b2pnZ29ZQ2xSdElNdEJTNnBnWENNWHRiYStMZUJ0ZXpFTy0tcEhZVHd3eUwxeTBuQmpRcXdyUFA4dz09--c2e9930792560c97e6fd22c91a6ae3ba123232",
+      "next_sync_token": "T1FNcjB4Nlc3OU1QczVBdFRqUGFmemxiSWU2alV6b2pnZ29ZQ2xSdElNdEJTNnBnWENNWHRiYStMZUJ0ZXpFTy0tcEhZVHd3eUwxeTBuQmpRcXdyUFA4dz09--c2e9930792560c97e6fd22c91a6ae3ba123232",
       "status": "OK"    
 }
 ```
