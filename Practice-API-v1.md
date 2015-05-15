@@ -151,6 +151,10 @@ Each result within the results array may contain the following fields:
 - `type` - describing the given practice. Possible types are:
   - `"SINGLE"` an individual practice with one doctor
   - `"GROUP"` for group practices.
+- `industries[]` generalizes all practice's fields into one or several of:
+  - `"ZAHNMEDIZIN"` - All dentist related fields
+  - `"FACHMEDIZIN"` - All regular doctor fields
+  - `"PRIVATMEDIZIN"` - Privat fields not covered by public insurance
 - `formatted_name` is a string containing the human-readable name of this practice
 - `name_components[]` is an array of separate name components. It can contain:
   - `gender` can be either: `"Herr"` or `"Frau"`
@@ -162,6 +166,7 @@ Each result within the results array may contain the following fields:
 - `international_phone_number` contains the place's phone number in international format.International format includes the country code, and is prefixed with the plus (+) sign. For example, the `international_phone_number` for Doxters's Berlin, Germany office is `"+49 30 609 849 65"` 
 - `url` contains the URL of the official doxter page for this practice
 - `rating` the user's overall rating for this practice.
+- `rating_count` the number of ratings for this practice.
 - `job_titles[]` contains an array of practice type or gender inflected specialties. For example: dentist will inflect to `"Zahnarzt"` for a single male practice, `"Zahnärztin"` for a single female practice and `"Zahnmedizin"` for a group practice.
 - `focuses[]` an array of focus areas of the practice. In contrast to the `job_titles` this is not a curated list. The list may contain entries like `"Ästhetische Zahnmedizin`", `"Prophylaxe"` or `"Invisalign"`
 - `photos[]` an array of photo urls. A Practice Search will return at most one photo object. 
