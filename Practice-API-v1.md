@@ -43,7 +43,6 @@ Search responses are returned JSON format. The following example shows a search 
             "formatted_address": "Paracelsusstraße 1, 93053 Regensburg",
             "international_phone_number": null,
             "url": "http://www.doxter.de/practices/54dde78366323021eb550000",
-            "rating": null,
             "job_titles": [
                 "Hals-Nasen-Ohrenheilkunde"
             ],
@@ -165,8 +164,8 @@ Each result within the results array may contain the following fields:
 - `formatted_address` is a string containing the human-readable address of this place.
 - `international_phone_number` contains the place's phone number in international format.International format includes the country code, and is prefixed with the plus (+) sign. For example, the `international_phone_number` for Doxters's Berlin, Germany office is `"+49 30 609 849 65"` 
 - `url` contains the URL of the official doxter page for this practice
-- `rating` the user's overall rating for this practice.
-- `rating_count` the number of ratings for this practice.
+- `rating` the user's overall rating for this practice. Optional.
+- `rating_count` the number of ratings for this practice. Optional, but always given when `rating` is.
 - `job_titles[]` contains an array of practice type or gender inflected specialties. For example: dentist will inflect to `"Zahnarzt"` for a single male practice, `"Zahnärztin"` for a single female practice and `"Zahnmedizin"` for a group practice.
 - `focuses[]` an array of focus areas of the practice. In contrast to the `job_titles` this is not a curated list. The list may contain entries like `"Ästhetische Zahnmedizin`", `"Prophylaxe"` or `"Invisalign"`
 - `photos[]` an array of photo urls. A Practice Search will return at most one photo object. 
