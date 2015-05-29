@@ -113,7 +113,18 @@ Search responses are returned JSON format. The following example shows a search 
                 "zip": "49080",
                 "city": "Osnabrück"
             },
-            "status": "LISTED"
+            "status": "LISTED",
+            "available_times": [
+                "2015-06-01T14:30:00+02:00",
+                "2015-06-03T10:00:00+02:00",
+                "2015-06-08T08:30:00+02:00",
+                "2015-06-08T14:30:00+02:00",
+                "2015-06-10T10:00:00+02:00",
+                "2015-06-15T08:30:00+02:00",
+                "2015-06-15T14:30:00+02:00",
+                "2015-06-17T10:00:00+02:00"
+            ]
+
         }],
       "next_sync_token": "T1FNcjB4Nlc3OU1QczVBdFRqUGFmemxiSWU2alV6b2pnZ29ZQ2xSdElNdEJTNnBnWENNWHRiYStMZUJ0ZXpFTy0tcEhZVHd3eUwxeTBuQmpRcXdyUFA4dz09--c2e9930792560c97e6fd22c91a6ae3ba123232",
       "status": "OK"    
@@ -178,7 +189,6 @@ Each result within the results array may contain the following fields:
 - `status`: Status of the practice. Possible values are:
   - `"DELETED"` - the practice has been deleted from doxter
   - `"LISTED"` - the practice is listed on doxter
-- `times[]`: An array of times in ISO8601 format with available times in this practice.
-
+- `available_times[]`: An array of times in ISO8601 format with available times in this practice.
 
 
