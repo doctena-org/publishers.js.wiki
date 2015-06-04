@@ -189,6 +189,6 @@ Each result within the results array may contain the following fields:
 - `status`: Status of the practice. Possible values are:
   - `"DELETED"` - the practice has been deleted from doxter
   - `"LISTED"` - the practice is listed on doxter
-- `available_times[]`: An array of times in ISO8601 format with available times in this practice. Optional.
+- `available_times[]`: An array of times in ISO8601 format with available times of this practice or this doctor. Optional. 
 
 
