@@ -1,3 +1,9 @@
+The following script consumes the API to generate a CSV file with the headers:
+
+```
+id;type;formatted_name;formatted_address;international_phone_number;rating;url;job_titles;focuses;photos;insurances;geometry;status
+```
+
 ```ruby
 require 'json'
 require 'csv'
