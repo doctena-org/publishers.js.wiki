@@ -190,5 +190,17 @@ Each result within the results array may contain the following fields:
   - `"DELETED"` - the practice has been deleted from doxter
   - `"LISTED"` - the practice is listed on doxter
 - `available_times[]`: An array of times in ISO8601 format with available times of this practice or this doctor. Optional. 
+- `doctors` is an array of doctors working at the practice. It contains:
+  - `id`
+  - `gender`
+  - `title`
+  - `first_name`
+  - `last_name`
+  - `job_titles`
+  - `focuses`
+  - `photo`
+  - `rating`
+  - `rating_count`
+  - `available_times`
 
 
